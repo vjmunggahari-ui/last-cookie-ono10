@@ -1,0 +1,11 @@
+import os
+
+LINE = 'I was quality-checking the last cookie for Santa. It passed. Completely.'
+
+def main():
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(LINE)
+
+if __name__ == "__main__":
+    main()
